@@ -57,6 +57,13 @@ class testInputMethods(unittest.TestCase):
         mod1ProjectRewritten.getItemPrice()
         self.assertEqual(mock_input.call_count, 3)
 
+    # TEST GETITEMPRICE FUNCTION STRING
+    @patch("builtins.input", side_effect=["A string", "1.50"])
+    def test_getItemPriceString(self, mock_input):
+
+        mod1ProjectRewritten.getItemPrice()
+        self.assertEqual(mock_input.call_count, 2)
+
 # ==================================================================
 
     # TEST GETITEMQUANTITY FUNCTION NORMAL
@@ -79,6 +86,13 @@ class testInputMethods(unittest.TestCase):
 
         mod1ProjectRewritten.getItemQuantity()
         self.assertEqual(mock_input.call_count, 3)
+
+    # TEST GETITEMQUANTITY FUNCTION STRING
+    @patch("builtins.input", side_effect=["A string", "2"])
+    def test_getItemQuantityString(self, mock_input):
+
+        mod1ProjectRewritten.getItemQuantity()
+        self.assertEqual(mock_input.call_count, 2)
 
 # ==================================================================
 
@@ -133,6 +147,22 @@ class testInputMethods(unittest.TestCase):
 
         total = mod1ProjectRewritten.getTotal(5.00, 2)
         self.assertEqual(total, 10.52)
+
+# ==================================================================
+
+    # TEST MAIN FUNCTION NO SUPER SHOPPER
+    @patch("builtins.input", side_effect=["Case of Pop", "5.98", "2", "Bobby Bearcat", "514 University Dr. Maryville MO 64468", ""])
+    def test_main(self, mock_input):
+
+        mod1ProjectRewritten.main()
+        self.assertEqual(mock_input.call_count, 6)
+
+    # TEST MAIN FUNCTION YES SUPER SHOPPER
+        @patch("builtins.input", side_effect=["Case of Pop", "5.98", "250", "Bobby Bearcat", "514 University Dr. Maryville MO 64468", ""])
+        def test_mainSuperShopper(self, mock_input):
+    
+            mod1ProjectRewritten.main()
+            self.assertEqual(mock_input.call_count, 6)
 
 # ==================================================================
 
