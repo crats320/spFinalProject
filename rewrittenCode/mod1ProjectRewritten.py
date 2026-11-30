@@ -142,7 +142,7 @@ def main():
   print("**************************************")
   print()
 
-  # get all of the information for the purchase
+  # GET ALL INFORMATION FOR PURCHASE
   item = getItemName()
   price = getItemPrice()
   quantity = getItemQuantity()
@@ -150,14 +150,14 @@ def main():
   address = getCustomerAddress()
   print()
 
-  # calculate the customer's total
+  # CALCULATE THE CUSTOMER'S TOTAL
   total = getTotal(price, quantity)
 
-  # receipt header
+  # RECEIPT HEADER
   print("********* Billing Information *********")
   print()
 
-  # print the user's information
+  # PRINT USER INFORMATION
   print(f"Contact name: {name}.")
   print(f"Address: {address}.")
   print(f"Item bought: {item}.")
@@ -165,12 +165,12 @@ def main():
   print(f"Total before tax: ${(price*quantity):.2f}.")
   print()
 
-  # print total
+  # PRINT TOTAL
   print(f"Thank you for shopping at the Online Super Store, {name}.")
   print(f"Your total for today is ${total:.2f}.")
   print()
 
-  # check to see if the user is a super shopper
+  # CHECK IF USER IS SUPER SHOPPER
   print("Wondering if you were a super shopper today?")
   print(f"The minimum amount needed to be a super shopper is ${superShopper:.2f}.")
 
@@ -181,12 +181,12 @@ def main():
     print(f"You spent ${total:.2f}. You were ${away:.2f} away from being a super shopper!")
   print()
 
-  # thank the user for using the program
+  # THANK USER FOR USING
   print("**************************************")
   print("Thank you for shopping with us! Have a great day!")
   print("**************************************")
 
-  # keep the program open until closed
+  # KEEP PROGRAM OPEN UNTIL ENTER HIT
   print()
   print()
   print()
