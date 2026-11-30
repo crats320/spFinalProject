@@ -80,6 +80,7 @@ def getItemQuantity():
         print("Quantity of items cannot be 0 or less.")
         print()
       
+      # if everything is good return the item quantity
       else:
         return quantity
 
@@ -101,7 +102,8 @@ def getCustomerName():
     # check the name length and that it isn't empty
     elif (len(name) <= 0):
       print("Your name field cannot be left empty.")
-    
+
+    # if everything is good return the customer name
     else:
       return name
 
@@ -119,7 +121,8 @@ def getCustomerAddress():
     # check the address length and that it isn't empty
     elif (len(address) <= 0):
       print("Your address field cannot be left empty.")
-    
+
+    # if everything is good return the customer address
     else:
       return address
 
