@@ -160,7 +160,7 @@ class testInputMethods(unittest.TestCase):
     # TEST MAIN FUNCTION YES SUPER SHOPPER
         @patch("builtins.input", side_effect=["Case of Pop", "5.98", "250", "Bobby Bearcat", "514 University Dr. Maryville MO 64468", ""])
         def test_mainSuperShopper(self, mock_input):
-    
+
             mod1ProjectRewritten.main()
             self.assertEqual(mock_input.call_count, 6)
 
