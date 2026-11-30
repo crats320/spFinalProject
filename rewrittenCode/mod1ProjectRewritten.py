@@ -14,7 +14,7 @@ maxItemLength = 50
 maxNameLength = 80
 maxAddressLength = 300
 
-# =======================================================================================================
+# ==================================================================
 
 # GET ITEM NAME FUNCTION
 def getItemName():
@@ -130,7 +130,7 @@ def getTotal(price, quantity):
   total = round(float((price * quantity * tax) + price * quantity), 2)
   return total
 
-# =======================================================================================================
+# ==================================================================
 
 # START THE ACTUAL CODE
 def main():

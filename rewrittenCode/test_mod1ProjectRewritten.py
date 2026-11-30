@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 import mod1ProjectRewritten
 
-# =======================================================================================================
+# ==================================================================
 
 class testInputMethods(unittest.TestCase):
 
@@ -33,7 +33,7 @@ class testInputMethods(unittest.TestCase):
     itemName = mod1ProjectRewritten.getItemName()
     self.assertEqual(mock_input.call_count, 2)
 
-# =======================================================================================================
+# ==================================================================
 
   # TEST GETITEMPRICE FUNCTION NORMAL
   @patch("builtins.input", return_value="5.98")
@@ -56,7 +56,7 @@ class testInputMethods(unittest.TestCase):
     itemPrice = mod1ProjectRewritten.getItemPrice()
     self.assertEqual(mock_input.call_count, 3)
 
-# =======================================================================================================
+# ==================================================================
 
   # TEST GETITEMQUANTITY FUNCTION NORMAL
   @patch("builtins.input", return_value="2")
@@ -79,7 +79,7 @@ class testInputMethods(unittest.TestCase):
     itemQuantity = mod1ProjectRewritten.getItemQuantity()
     self.assertEqual(mock_input.call_count, 3)
 
-# =======================================================================================================
+# ==================================================================
 
   # TEST GETCUSTOMERNAME FUNCTION NORMAL
   @patch("builtins.input", return_value="Bobby Bearcat")
@@ -102,7 +102,7 @@ class testInputMethods(unittest.TestCase):
     customerName = mod1ProjectRewritten.getCustomerName()
     self.assertEqual(mock_input.call_count, 2)
 
-# =======================================================================================================
+# ==================================================================
 
   # TEST GETCUSTOMERADDRESS FUNCTION NORMAL
   @patch("builtins.input", return_value="514 University Dr. Maryville MO 64468")
@@ -125,7 +125,7 @@ class testInputMethods(unittest.TestCase):
     customerAddress = mod1ProjectRewritten.getCustomerAddress()
     self.assertEqual(mock_input.call_count, 2)
 
-# =======================================================================================================
+# ==================================================================
 
 # TEST THE GETTOTAL FUNCTION
   def test_getTotal(self):
@@ -133,7 +133,7 @@ class testInputMethods(unittest.TestCase):
     total = mod1ProjectRewritten.getTotal(5.00, 2)
     self.assertEqual(total, 10.52)
 
-# =======================================================================================================
+# ==================================================================
 
 if __name__ == "__main__":
-  unittest.main()
+    unittest.main()
