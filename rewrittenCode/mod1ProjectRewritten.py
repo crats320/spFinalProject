@@ -157,6 +157,14 @@ def main():
   print("********* Billing Information *********")
   print()
 
+  # print the user's information
+  print(f"Contact name: {name}.")
+  print(f"Address: {address}.")
+  print(f"Item bought: {item}.")
+  print(f"Item quantity: {quantity}.")
+  print(f"Total before tax: ${(price*quantity):.2f}.")
+  print()
+
   # print total
   print(f"Thank you for shopping at the Online Super Store, {name}.")
   print(f"Your total for today is ${total:.2f}.")
