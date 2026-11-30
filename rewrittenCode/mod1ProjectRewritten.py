@@ -21,17 +21,17 @@ def getItemName():
   while True:
     item = input("Please enter the name of your item: ").strip()
 
-    # check item's length and make sure its shorter than the character length
+    # CHECK ITEMS LENGTH ISNT LARGER THAN MAX
     if (len(item) > maxItemLength):
       print(f"Item's name cannot be longer than {maxItemLength} characters.")
       print()
     
-    # check the item's length and make sure it isn't 0
+    # CHECK ITEMS LENGTH ISNT 0
     elif (len(item) == 0):
       print("Item's name cannot be 0 characters.")
       print()
 
-    # if everything is good return the item name
+    # RETURN IF OKAY
     else:
       return item
   
@@ -44,17 +44,17 @@ def getItemPrice():
       price = float(input("Please enter the price of your item: ").strip())
       price = round(price, 2)
 
-      # check the price isn't more than the max price
+      # CHECK PRICE ISNT LARGER THAN MAX
       if (price > maxPrice):
         print(f"Item cannot be worth more than ${maxPrice:.2f}.")
         print()
       
-      # check the price isn't 0 or a negative number
+      # CHECK PRICE ISNT 0
       elif (price <= 0):
         print("Item cannot be worth $0 or less.")
         print()
       
-      # if everything is good return the item price
+      # RETURN IF OKAY
       else:
         return price
     
@@ -70,17 +70,17 @@ def getItemQuantity():
     try:
       quantity = int(input("Please enter the quantity of items bought: ").strip())
 
-      # check the amount of items isn't more than the max quantity
+      # CHECK QUANTITY ISNT LARGER THAN MAX
       if (quantity > maxQuantity):
         print(f"Quantity of items cannot exceed {maxQuantity}.")
         print()
       
-      # check the amount of items isn't 0 or less
+      # CHECK PRICE ISNT 0
       elif (quantity <= 0):
         print("Quantity of items cannot be 0 or less.")
         print()
       
-      # if everything is good return the item quantity
+      # RETURN IF OKAY
       else:
         return quantity
 
@@ -95,15 +95,15 @@ def getCustomerName():
   while True:
     name = input("Please enter your name: ").strip()
 
-    # check the name length and that it doesn't exceed the character limit
+    # CHECK NAME LENGTH ISNT LARGER THAN MAX
     if (len(name) > maxNameLength):
       print(f"Your name's length cannot be longer than {maxNameLength} characters.")
     
-    # check the name length and that it isn't empty
+    # CHECK NAME LENGTH ISNT 0
     elif (len(name) <= 0):
       print("Your name field cannot be left empty.")
 
-    # if everything is good return the customer name
+    # RETURN IF OKAY
     else:
       return name
 
@@ -114,15 +114,15 @@ def getCustomerAddress():
   while True:
     address = input("Please enter your address: ").strip()
 
-    # check the address length and that it doesn't exceed the character limit
+    # CHECK ADDRESS LENGTH ISNT LARGER THAN MAX
     if (len(address) > maxAddressLength):
       print(f"Your address' length cannot be longer than {maxAddressLength} characters.")
     
-    # check the address length and that it isn't empty
+    # CHECK ADDRESS LENGTH ISNT 0
     elif (len(address) <= 0):
       print("Your address field cannot be left empty.")
 
-    # if everything is good return the customer address
+    # RETURN IF OKAY
     else:
       return address
 
