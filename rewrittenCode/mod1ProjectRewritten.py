@@ -96,10 +96,12 @@ def getCustomerName():
         # CHECK NAME LENGTH ISNT LARGER THAN MAX
         if (len(name) > maxNameLength):
             print(f"Your name's length cannot be longer than {maxNameLength} characters.")
+            print()
 
         # CHECK NAME LENGTH ISNT 0
         elif (len(name) <= 0):
             print("Your name field cannot be left empty.")
+            print()
 
         # RETURN IF OKAY
         else:
@@ -114,10 +116,12 @@ def getCustomerAddress():
         # CHECK ADDRESS LENGTH ISNT LARGER THAN MAX
         if (len(address) > maxAddressLength):
             print(f"Your address' length cannot be longer than {maxAddressLength} characters.")
+            print()
 
         # CHECK ADDRESS LENGTH ISNT 0
         elif (len(address) <= 0):
             print("Your address field cannot be left empty.")
+            print()
 
         # RETURN IF OKAY
         else:
